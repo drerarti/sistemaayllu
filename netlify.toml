@@ -1,0 +1,10 @@
+[build]
+  functions = "netlify/functions"
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+[[scheduled.functions]]
+  name = "expirar_reservas_confirmadas"
+  cron = "0 3 * * *"
